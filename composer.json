@@ -1,0 +1,11 @@
+{
+  "name": "evoltecs/kinga",
+  "description": "Kinga website security for PHP: stop bots, password guessing, fake sign-ups and floods in Laravel, WordPress, CodeIgniter, Symfony or plain PHP.",
+  "type": "library",
+  "license": "MIT",
+  "keywords": ["security", "bot-protection", "rate-limit", "login-protection", "laravel", "kinga"],
+  "homepage": "https://kinga.evoltecs.com",
+  "authors": [{ "name": "EvolTechs Software Solutions" }],
+  "require": { "php": ">=7.4", "ext-curl": "*", "ext-json": "*" },
+  "autoload": { "classmap": ["Kinga.php"] }
+}
